@@ -5,3 +5,5 @@ For the game jam, we want to make a game that is a top-down dungeon crawler, sim
 
 With a focus on stealth-based gameplay, the goal of the player is to retrieve a great treasure hidden away deep in the dungeon. The dungeon is focused on solving puzzles and avoiding enemies.
 
+Potential Names: Javascript Dungeons, Flying Fortress,
+
