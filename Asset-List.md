@@ -1,7 +1,7 @@
 ## All Sprites have to be in a 10wx20h grid.
 
 ### Character Sprites:
-     Front, Back, Facing Left, Facing Right
+     Front -> Facing Left (3/4ths view)
 ### Background tiles:
      Floor Tiles
      Door Tiles
