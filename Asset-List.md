@@ -6,3 +6,9 @@
      Floor Tiles
      Door Tiles
 ### Enemies: 
+
+### Puzzle Elements:
+     Torches
+     Ice Blocks
+     Light
+     Mirror
