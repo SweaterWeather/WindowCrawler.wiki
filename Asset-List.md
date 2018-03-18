@@ -6,7 +6,9 @@
      Floor Tiles
      Door Tiles
 ### Enemies: 
-
+     Skeletons
+     Slimes
+     Bats
 ### Puzzle Elements:
      Torches
      Ice Blocks
