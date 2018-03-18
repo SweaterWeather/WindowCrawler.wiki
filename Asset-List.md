@@ -5,6 +5,7 @@
 ### Background tiles:
      Floor Tiles
      Door Tiles
+     Wall Tiles
 ### Enemies: 
      Skeletons
      Slimes
