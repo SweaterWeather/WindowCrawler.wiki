@@ -15,3 +15,4 @@
      Ice Blocks
      Light
      Mirror
+     Light Target
